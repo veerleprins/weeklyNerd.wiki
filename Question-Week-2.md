@@ -1,6 +1,6 @@
 Within the minor, 3 questions were asked to make me as a new front-end developer think about the field, what I have learned and of course to form an opinion about this.
 
-## Businesses and accessibility
+## Businesses and diversity
 
 The second question is:
 

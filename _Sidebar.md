@@ -6,7 +6,7 @@
 
 [:grey_question: A good front-end developer](https://github.com/veerleprins/weeklyNerd/wiki/Question-Week-1)
 
-[:grey_question: Businesses and accessibility](https://github.com/veerleprins/weeklyNerd/wiki/Question-Week-2)
+[:grey_question: Businesses and diversity](https://github.com/veerleprins/weeklyNerd/wiki/Question-Week-2)
 
 [:grey_question: Learned from the courses](https://github.com/veerleprins/weeklyNerd/wiki/Question-Week-3)
 
