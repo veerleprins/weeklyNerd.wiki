@@ -4,7 +4,7 @@
 
 **_Weekly questions_**
 
-[:grey_question: Question - Week 1](https://github.com/veerleprins/weeklyNerd/wiki/Question-Week-1)
+[:grey_question: What is a good front-end developer?](https://github.com/veerleprins/weeklyNerd/wiki/Question-Week-1)
 
 [:grey_question: Question - Week 2](https://github.com/veerleprins/weeklyNerd/wiki/Question-Week-2)
 
