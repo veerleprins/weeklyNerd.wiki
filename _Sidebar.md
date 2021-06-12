@@ -4,11 +4,11 @@
 
 **_Weekly questions_**
 
-[:grey_question: What is a good front-end developer?](https://github.com/veerleprins/weeklyNerd/wiki/Question-Week-1)
+[:grey_question: A good front-end developer](https://github.com/veerleprins/weeklyNerd/wiki/Question-Week-1)
 
-[:grey_question: Question - Week 2](https://github.com/veerleprins/weeklyNerd/wiki/Question-Week-2)
+[:grey_question: Businesses and accessibility](https://github.com/veerleprins/weeklyNerd/wiki/Question-Week-2)
 
-[:grey_question: Question - Week 3](https://github.com/veerleprins/weeklyNerd/wiki/Question-Week-3)
+[:grey_question: Learned from the courses](https://github.com/veerleprins/weeklyNerd/wiki/Question-Week-3)
 
 **_Articles:_**
 
