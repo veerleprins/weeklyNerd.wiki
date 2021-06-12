@@ -1,0 +1,31 @@
+**Index:**
+
+[:house: Home](https://github.com/veerleprins/weeklyNerd/wiki)
+
+**_Weekly questions_**
+
+[:grey_question: Question - Week 1](https://github.com/veerleprins/weeklyNerd/wiki/Question-Week-1)
+
+[:grey_question: Question - Week 2](https://github.com/veerleprins/weeklyNerd/wiki/Question-Week-2)
+
+[:grey_question: Question - Week 3](https://github.com/veerleprins/weeklyNerd/wiki/Question-Week-3)
+
+**_Articles:_**
+
+[:page_with_curl: Article 1](https://github.com/veerleprins/weeklyNerd/wiki/Article-Week-1)
+
+[:page_with_curl: Article 2](https://github.com/veerleprins/weeklyNerd/wiki/Article-Week-2)
+
+[:page_with_curl: Article 3](https://github.com/veerleprins/weeklyNerd/wiki/Article-Week-3)
+
+**_Notes guest lectures:_**
+
+[:pencil: Dept](https://github.com/veerleprins/weeklyNerd/wiki/Guest-lecture-Dept)
+
+[:pencil: Label A](https://github.com/veerleprins/weeklyNerd/wiki/Guest-lecture-Label-A)
+
+[:pencil: Build in Amsterdam](https://github.com/veerleprins/weeklyNerd/wiki/Guest-lecture-Bia)
+
+[:pencil: Triple](https://github.com/veerleprins/weeklyNerd/wiki/Guest-lecture-Triple)
+
+[:pencil: Mirabeau](https://github.com/veerleprins/weeklyNerd/wiki/Guest-lecture-Mirabeau)
