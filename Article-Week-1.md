@@ -1,14 +1,8 @@
-<!-- Progressive enhancement -->
-
 ## What do cake and code have in common?
-
-<!-- Introduction -->
 
 Just imagine: You are abroad and trying to find a good restaurant nearby. Since there is no WiFi available, you use your own internet connection to look for a suitable website. When you have seen a good site, of course you try to open it. The point is: Because you're abroad, you have a bad internet connection so the JavaScript and CSS files can't be loaded. This will only show you the HTML page. The whole site has become unusable. Frustrated, you close the site and then walk around the old-fashioned way, hoping to find a good restaurant.
 
 This is a good example of why it is very important for developers to ensure that websites can be viewed everywhere. But how can you as a developer ensure this? This can be done by building the website in a progressive enhancement way. Progress... What? Yes, progressive enhancement.
-
-<!-- What is it -->
 
 ### What is Progressive Enhancement (PE)?
 
@@ -65,6 +59,22 @@ if (window.sessionStorage) {
 
 In addition, it is very important to constantly check the website '[CanIUse.com](caniuse.com)' to check whether a certain piece of code that you want to use is also accessible to many people.
 
+### Why would you use it?
+
+Actually, there are two clear reasons for this: improving accessibility and performance by thinking about and using progressive enhancement.
+
+Accessibility is, of course, a matter of course. There are many people who access the internet with, for example, an outdated browser alone. One reason for this may be that people do not know how to update their browser (think of older people who are less technical), it is not possible to update a browser to a newer version (think of people abroad who do not have about the latest computers / telephones) or because they don't have time for this at the moment (busy business people who quickly search for something on the internet). By taking this into account in your code (feature detection) you ensure that more people can still use your website, even though they do not get to see certain beautiful experiences.
+
+Performance is another reason why progressive enhancement is so important. Because more and more features are added and websites are becoming larger in size, this ensures a longer loading time of websites. By putting the content of the page (and therefore the goal) first, it is ensured that users can already start viewing the website while it is still being loaded.
+
 ### Conclusion
 
 So, progressive enhancement is a way to build your code in such a way that every user, wherever and in whatever circumstances, can use your website or application. It is therefore important that you start with the purpose of your application or website and improve the experience layer by layer. In code it is important to write fallbacks for this or to check whether this feature is present / enabled.
+
+---
+
+Sources that I've used:
+
+- Fessenden, T. (2017, 17 maart). A Theory of User Delight: Why Usability Is the Foundation for Delightful Experiences. Nielsen Norman Group. https://www.nngroup.com/articles/theory-user-delight/#:%7E:text=Much%20like%20Maslow’s%20hierarchy%2C%20Aarron,advanced%20needs%20can%20be%20addressed.&text=Only%20when%20a%20product%20is,enjoyable%20aspects%20of%20the%20experience.
+- Pickering, H. (2021, 4 januari). Is Progressive Enhancement Dead Yet? [Video]. https://briefs.video/videos/is-progressive-enhancement-dead-yet/
+- Abati, A. (2019, 11 oktober). A quick introduction to progressive enhancement. LogRocket Blog. https://blog.logrocket.com/a-quick-introduction-to-progressive-enhancement/
