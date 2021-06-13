@@ -24,6 +24,8 @@ The first layer that Aarron Walter named is the functional layer. In this layer 
 
 The second layer is the reliable layer. In this layer it is important that no matter how many times you repeat the base layer, it should always stay the same and the functionality should always be accessible. In the case of the cake, this relates to the ingredients and quantities: Even if you used the same ingredients 100 times with exactly the same conditions, the exact same cake should always be created. However, the cake still remains a bit dry, which means that the experience of eating a cake is not optimal.
 
+![basic-cake](https://user-images.githubusercontent.com/35265583/121821336-b513c880-cc98-11eb-9ec2-c561fd4422f7.png)![basic-cake](https://user-images.githubusercontent.com/35265583/121821336-b513c880-cc98-11eb-9ec2-c561fd4422f7.png)
+
 #### Usable
 
 The third layer is the usable layer, in which the experience for the user has already been greatly improved. Instead of being able to execute the basic function, the basic function can now be executed in an easier way. In the case of the cake, a layer of icing has now been added. This makes the cake easier to eat and therefore the experience of eating a cake will improve.
