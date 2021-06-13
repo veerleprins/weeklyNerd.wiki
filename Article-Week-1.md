@@ -18,7 +18,7 @@ Personally, I always thought that progressive enhancement was purely a way of 'H
 
 The first layer that Aarron Walter named is the functional layer. In this layer it is important that the minimum functionality must work properly. In the case of the cake, it is important that the basic function for which the cake is made must be able to be performed: _eating the cake_. It doesn't taste like the best cake out there and you won't have the best experience eating this cake (because of the dryness and how it looks), but eating (the basic function) is possible.
 
-![basic-cake](https://user-images.githubusercontent.com/35265583/121821289-6ebe6980-cc98-11eb-924e-ad7a4c5dcaf5.jpg)
+![basic-cake](https://user-images.githubusercontent.com/35265583/121821336-b513c880-cc98-11eb-9ec2-c561fd4422f7.png)
 
 #### Reliable
 
@@ -28,13 +28,13 @@ The second layer is the reliable layer. In this layer it is important that no ma
 
 The third layer is the usable layer, in which the experience for the user has already been greatly improved. Instead of being able to execute the basic function, the basic function can now be executed in an easier way. In the case of the cake, a layer of icing has now been added. This makes the cake easier to eat and therefore the experience of eating a cake will improve.
 
-![usable-frosting](https://user-images.githubusercontent.com/35265583/121821292-70882d00-cc98-11eb-9386-6d8566868874.jpg)
+![usable-frosting](https://user-images.githubusercontent.com/35265583/121821334-b3e29b80-cc98-11eb-83c4-20474a26efcd.png)
 
 #### Pleasurable
 
 The last layer is the pleasurable layer. Everything comes together in this layer: This is the ultimate user experience. In the case of the cake, this means that a tasty sauce and candles have been added. This ensures that someone actually enjoys eating the cake and will remember it, in other words the ultimate user experience.
 
-![candle-cake](https://user-images.githubusercontent.com/35265583/121821291-6fef9680-cc98-11eb-835f-db637ccd9617.jpg)
+![candle-cake](https://user-images.githubusercontent.com/35265583/121821335-b47b3200-cc98-11eb-968e-4eccf8b4ada6.png)
 
 #### So...
 
