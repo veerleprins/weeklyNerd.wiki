@@ -12,7 +12,7 @@
 
 **_Articles:_**
 
-[:page_with_curl: Article 1](https://github.com/veerleprins/weeklyNerd/wiki/Article-Week-1)
+[:page_with_curl: What do cake and code have in common?](https://github.com/veerleprins/weeklyNerd/wiki/Article-Week-1)
 
 [:page_with_curl: Article 2](https://github.com/veerleprins/weeklyNerd/wiki/Article-Week-2)
 
