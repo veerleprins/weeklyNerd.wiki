@@ -14,6 +14,9 @@ These features include receiving notifications, offline use, overall appearance,
 
 In other words: _Progressive Web Apps are in between the browser and mobile apps_.
 
+![Alexander Shatov on Unsplash: Apps](https://user-images.githubusercontent.com/35265583/121826416-ce783d00-ccb7-11eb-8925-a4a191ae71b0.jpeg)
+_Picture by Alexander Shatov on [Unsplash](https://unsplash.com/photos/mr4JG4SYOF8)_
+
 ### When does a site comply with a PWA?
 
 There are some rules in place to control when a application serves as a progressive web app.
