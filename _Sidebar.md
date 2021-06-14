@@ -14,9 +14,9 @@
 
 [:page_with_curl: What do cake and code have in common?](https://github.com/veerleprins/weeklyNerd/wiki/Article-Week-1)
 
-[:page_with_curl: Article 2](https://github.com/veerleprins/weeklyNerd/wiki/Article-Week-2)
+[:page_with_curl: Why chemistry can be important when coding](https://github.com/veerleprins/weeklyNerd/wiki/Article-Week-2)
 
-[:page_with_curl: Article 3](https://github.com/veerleprins/weeklyNerd/wiki/Article-Week-3)
+[:page_with_curl: Why Progressive Web Apps are the future](https://github.com/veerleprins/weeklyNerd/wiki/Article-Week-3)
 
 **_Notes guest lectures:_**
 
